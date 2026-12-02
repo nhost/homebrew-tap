@@ -4,30 +4,30 @@
 class Nhost < Formula
   desc "Nhost CLI for local development, project management, and deployments"
   homepage "https://github.com/nhost/nhost"
-  version "1.53.0"
+  version "1.54.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nhost/nhost/releases/download/cli@#{version}/cli-#{version}-darwin-arm64.tar.gz"
-      sha256 "68be8d7b405109800409c518d94b210ccef3b3bb7a99c8023ca4483dee9bc177"
+      sha256 "2703bfc38ec6d71e8e92cfe31c20d6ec52b657efba4b25aca8117556087f6c1d"
     end
 
     on_intel do
       url "https://github.com/nhost/nhost/releases/download/cli@#{version}/cli-#{version}-darwin-amd64.tar.gz"
-      sha256 "c0ddeb176fbdd7d56f0ef75764feb692698a80d188ca4e75ecbdaf4fe5df85ca"
+      sha256 "e01a1d84731526b2ba7bf0b6d4318598ab62170ca66ff42da540e7d4a3701b9b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nhost/nhost/releases/download/cli@#{version}/cli-#{version}-linux-arm64.tar.gz"
-      sha256 "977ab30e14df00d9570596f2cdb0f86d9844bfd54d46a220e54be7d6b6a44b2d"
+      sha256 "97af3d952a4e30afa9c48e6e68b7ebfbef741b70704ea1cd13ec6c80a19e3081"
     end
 
     on_intel do
       url "https://github.com/nhost/nhost/releases/download/cli@#{version}/cli-#{version}-linux-amd64.tar.gz"
-      sha256 "2eb82b4f92a656113818a395253a9b4a7a6a3fef336043954213728723cfb188"
+      sha256 "0dc2b30bcd0e4de5dde230cb2712fba5dfa173f814e8abd5c892101cd5c8d269"
     end
   end
 
